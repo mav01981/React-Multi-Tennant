@@ -9,6 +9,7 @@
 
   <ItemGroup>
     <!-- Core Identity base types (ApplicationUser/ApplicationRole) without EF Core. -->
+    <PackageReference Include="Microsoft.Extensions.Identity.Core" Version="10.0.16" />
     <PackageReference Include="Microsoft.Extensions.Identity.Stores" Version="10.0.0" />
   </ItemGroup>
 
